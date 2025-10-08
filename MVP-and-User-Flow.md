@@ -1,4 +1,4 @@
-## ⚙️ MVP Features
+## MVP Features
 
 | Tính năng | Mô tả | Lý do |
 |------------|--------|----------------------|
@@ -13,16 +13,16 @@
 
 ---
 
-## 💡 Impact–Effort Matrix
+## Impact–Effort Matrix
 
 | **Impact \ Effort** | **Low Effort** | **High Effort** |
 |----------------------|----------------|-----------------|
-| **High Impact** | ✅ **Quick wins**:<br>- Thêm người nợ<br>- Tạo nhắc đơn giản<br>- Đánh dấu “Đã trả”<br>- Dashboard cơ bản | 🚀 **Major projects**:<br>- Multi-channel (SMS/Email)<br>- Recurring + timezone correctness<br>- Báo cáo, thống kê theo thời gian<br>- Push notifications |
-| **Low Impact** | ✳️ **Fill-ins**:<br>- Theme / UI nhỏ<br>- Import/Export CSV | 🕳️ **Time sinks**:<br>- Payment integration<br>- Multi-currency<br>- Full 2FA + SSO enterprise |
+| **High Impact** | **Quick wins**:<br>- Thêm người nợ<br>- Tạo nhắc đơn giản<br>- Đánh dấu “Đã trả”<br>- Dashboard cơ bản | **Major projects**:<br>- Multi-channel (SMS/Email)<br>- Recurring + timezone correctness<br>- Báo cáo, thống kê theo thời gian<br>- Push notifications |
+| **Low Impact** | **Fill-ins**:<br>- Theme / UI nhỏ<br>- Import/Export CSV | **Time sinks**:<br>- Payment integration<br>- Multi-currency<br>- Full 2FA + SSO enterprise |
 
 ---
 
-## 🚀 MVP Scope (First Release)
+## MVP Scope (First Release)
 
 ✅ Quản lý liên hệ  
 ✅ Tạo nhắc nợ  
@@ -41,11 +41,11 @@
 
 ---
 
-## 🧭 User Flows
+## User Flows
 
-📄 [Xem sơ đồ chi tiết tại đây](https://drive.google.com/file/d/1EjVC-ADpIqmndTyAEr1s8hg6HoaoEqbU/view?usp=sharing)
+[Xem sơ đồ chi tiết tại đây](https://drive.google.com/file/d/1EjVC-ADpIqmndTyAEr1s8hg6HoaoEqbU/view?usp=sharing)
 
-### 🔗 Flow 1: Tạo nhắc nợ (Create Reminder)
+### Flow 1: Tạo nhắc nợ (Create Reminder)
 
 #### Step-by-step
 
@@ -68,7 +68,7 @@
 
 ---
 
-### 🔔 Flow 2: Nhận & xử lý thông báo (Remind & Mark Paid)
+### Flow 2: Nhận & xử lý thông báo (Remind & Mark Paid)
 
 #### Step-by-step
 
@@ -80,9 +80,9 @@
    - Hạn trả  
 3. User tap vào thông báo → mở **chi tiết nhắc nợ**.  
 4. Trong detail view có 3 nút:
-   - ✅ **Đã trả**  
-   - 🕓 **Nhắc lại (Snooze)**  
-   - 📞 **Liên hệ**
+   - **Đã trả**  
+   - **Nhắc lại (Snooze)**  
+   - **Liên hệ**
 5. Nếu chọn **Đã trả**:
    - Hiện confirm dialog (có thể nhập ngày/ghi chú).  
    - Khi confirm → cập nhật trạng thái, lưu history, hủy reminder lặp.  
