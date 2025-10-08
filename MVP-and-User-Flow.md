@@ -1,26 +1,11 @@
-# 📱 App Nhắc Nợ — MVP & User Flows
-
-## 🎯 Giả định (để lập scope MVP)
-
-**Mục tiêu:**  
-Người dùng cá nhân quản lý nợ cá nhân — *thêm người nợ, tạo nhắc nợ, nhận nhắc, đánh dấu đã trả.*
-
-**Phạm vi:**
-- ❌ Không yêu cầu tích hợp ngân hàng hoặc xử lý thanh toán tự động trong MVP.  
-- 🔔 Thông báo ban đầu: **In-app + Push notification** *(SMS/Email là nâng cấp sau).*  
-- 👤 Một người dùng (account) có thể quản lý nhiều khoản nợ.  
-- 👥 Multi-party / chia nhóm sẽ được phát triển trong phiên bản sau.
-
----
-
 ## ⚙️ MVP Features
 
-| Tính năng | Mô tả | Lý do nằm trong MVP |
+| Tính năng | Mô tả | Lý do |
 |------------|--------|----------------------|
 | **1. Đăng ký / Đăng nhập** | Email / Phone hoặc “Continue as Guest” | Lưu dữ liệu người dùng, phân biệt dữ liệu, bảo mật cơ bản. |
-| **2. Quản lý liên hệ (Debtor)** | Thêm / Sửa / Xóa người nợ *(tên, phone, email, note)* | Cốt lõi – không thể có nhắc nợ nếu không có đối tượng. |
-| **3. Tạo nhắc nợ (Debt Entry)** | Số tiền, hạn trả, mô tả, lặp lại (tùy chọn), mức ưu tiên | Cốt lõi của app. |
-| **4. Danh sách & Dashboard đơn giản** | Upcoming / Overdue / All | UX tối thiểu để dùng hàng ngày. |
+| **2. Quản lý liên hệ (Debtor)** | Thêm / Sửa / Xóa người nợ *(tên, phone, email, note)* | Tính năng cốt lõi. |
+| **3. Tạo nhắc nợ (Debt Entry)** | Số tiền, hạn trả, mô tả, lặp lại (tùy chọn), mức ưu tiên | Tính năng cốt lõi. |
+| **4. Danh sách & Dashboard đơn giản** | Upcoming / Overdue / All | UX tối thiểu. |
 | **5. Thông báo & Reminders** | In-app + Push local | Đảm bảo người dùng nhận nhắc đúng hạn. |
 | **6. Đánh dấu “Đã trả” / Snooze / Ghi chú** | Cập nhật trạng thái, lưu lịch sử thanh toán | Cần hành động sau khi nhận nhắc. |
 | **7. Lịch sử (Timeline)** | Lưu log cho từng debtor / debt item | Minh bạch, tra cứu nhanh. |
@@ -35,23 +20,17 @@ Người dùng cá nhân quản lý nợ cá nhân — *thêm người nợ, t�
 | **High Impact** | ✅ **Quick wins**:<br>- Thêm người nợ<br>- Tạo nhắc đơn giản<br>- Đánh dấu “Đã trả”<br>- Dashboard cơ bản | 🚀 **Major projects**:<br>- Multi-channel (SMS/Email)<br>- Recurring + timezone correctness<br>- Báo cáo, thống kê theo thời gian<br>- Push notifications |
 | **Low Impact** | ✳️ **Fill-ins**:<br>- Theme / UI nhỏ<br>- Import/Export CSV | 🕳️ **Time sinks**:<br>- Payment integration<br>- Multi-currency<br>- Full 2FA + SSO enterprise |
 
-**Giải thích lựa chọn:**
-- **Quick wins:** Cần có trong MVP – giá trị cốt lõi, validate nhanh ý tưởng.  
-- **Big bets:** Có giá trị cao nhưng phức tạp, để lại cho roadmap sau.  
-- **Time sinks:** Nặng tài nguyên, ít giá trị ngắn hạn, nên bỏ qua trong v1.
-
 ---
 
 ## 🚀 MVP Scope (First Release)
 
-**Bắt buộc (v1.0):**  
-✅ (2) Quản lý liên hệ  
-✅ (3) Tạo nhắc nợ  
-✅ (4) Dashboard  
-✅ (5) Push/In-app minimal  
-✅ (6) Đánh dấu đã trả  
-✅ (7) Lịch sử cơ bản  
-✅ (8) Cài đặt thông báo  
+✅ Quản lý liên hệ  
+✅ Tạo nhắc nợ  
+✅ Dashboard  
+✅ Push/In-app minimal  
+✅ Đánh dấu đã trả  
+✅ Lịch sử cơ bản  
+✅ Cài đặt thông báo  
 ✅ Guest login  
 
 **Lùi (Post-MVP):**  
@@ -60,17 +39,13 @@ Người dùng cá nhân quản lý nợ cá nhân — *thêm người nợ, t�
 - Multi-user/group debts  
 - Import bank statements  
 
-**Lý do:**  
-Vòng lặp giá trị:  
-→ **Tạo nhắc → Được nhắc → Đánh dấu trả → Lưu lịch sử**  
-Nếu thiếu thông báo, vòng lặp bị phá vỡ.
-
 ---
 
 ## 🧭 User Flows
 
+📄 [Xem sơ đồ chi tiết tại đây](https://drive.google.com/file/d/1EjVC-ADpIqmndTyAEr1s8hg6HoaoEqbU/view?usp=sharing)
+
 ### 🔗 Flow 1: Tạo nhắc nợ (Create Reminder)
-📄 [Xem sơ đồ chi tiết trên Google Drive](https://drive.google.com/file/d/1EjVC-ADpIqmndTyAEr1s8hg6HoaoEqbU/view?usp=sharing)
 
 #### Step-by-step
 
@@ -122,16 +97,3 @@ Nếu thiếu thông báo, vòng lặp bị phá vỡ.
 - Khi **mark paid**, nếu có nhiều reminder lặp → cần rule rõ (hủy tất cả hay chỉ instance hiện tại).
 
 ---
-
-## ✅ Acceptance Criteria (cho QA)
-
-- Tạo debtor + tạo nhắc → xuất hiện trong danh sách **Upcoming** với đúng ngày/giờ.  
-- Đến thời điểm nhắc → thiết bị nhận push và tap mở đúng **detail screen**.  
-- Đánh dấu **“Đã trả”** → cập nhật trạng thái + lưu **history entry**.  
-- UI hiển thị **Overdue items** rõ ràng (màu sắc / label).  
-
----
-
-> 💬 **Gợi ý:**  
-> Dự án có thể bắt đầu với **React Native (frontend)** + **Node.js/Express (backend)** + **SQLite hoặc PostgreSQL**,  
-> triển khai job scheduler bằng **BullMQ / Agenda** để thực hiện push/local reminders.
