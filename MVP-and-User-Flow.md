@@ -24,7 +24,7 @@
 
 ## MVP Scope (First Release)
 
-✅ Đăng kí/ đăng nhập
+✅ Đăng kí/ đăng nhập 
 ✅ Quản lý liên hệ  
 ✅ Tạo nhắc nợ  
 ✅ Dashboard  
