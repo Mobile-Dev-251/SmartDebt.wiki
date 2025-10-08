@@ -17,13 +17,14 @@
 
 | **Impact \ Effort** | **Low Effort** | **High Effort** |
 |----------------------|----------------|-----------------|
-| **High Impact** | **Quick wins**:<br>- Thêm người nợ<br>- Tạo nhắc đơn giản<br>- Đánh dấu “Đã trả”<br>- Dashboard cơ bản | **Major projects**:<br>- Multi-channel (SMS/Email)<br>- Recurring + timezone correctness<br>- Báo cáo, thống kê theo thời gian<br>- Push notifications |
-| **Low Impact** | **Fill-ins**:<br>- Theme / UI nhỏ<br>- Import/Export CSV | **Time sinks**:<br>- Payment integration<br>- Multi-currency<br>- Full 2FA + SSO enterprise |
+| **High Impact** | **Quick wins**:<br>- Thêm người nợ<br>- Tạo nhắc đơn giản<br>- Đánh dấu “Đã trả”<br>- Dashboard cơ bản | **Major projects**:<br>- SMS/Email<br>- Báo cáo, thống kê theo thời gian<br>- Push notifications |
+| **Low Impact** | **Fill-ins**:<br>- Theme / UI nhỏ<br>- Import/Export CSV | **Time sinks**:<br>- Payment integration<br>- Thêm nhiều loại tiền tệ|
 
 ---
 
 ## MVP Scope (First Release)
 
+✅ Đăng kí/ đăng nhập
 ✅ Quản lý liên hệ  
 ✅ Tạo nhắc nợ  
 ✅ Dashboard  
@@ -34,10 +35,10 @@
 ✅ Guest login  
 
 **Lùi (Post-MVP):**  
-- SMS/Email reminders  
+- SMS/Email
 - Payment integration  
 - Multi-user/group debts  
-- Import bank statements  
+- ...
 
 ---
 
