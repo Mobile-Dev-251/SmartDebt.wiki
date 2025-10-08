@@ -17,7 +17,7 @@
 ### Debt Payoff Planner - Ứng dụng chuyên theo dõi và lên kế hoạch trả nợ
 <img src="https://play-lh.googleusercontent.com/ROZd7Co2AnO4u4r4-nRfIfVXK0wM8GooZ-OWRXB36dS4BXUILUNBVWqgHwIdc0YDkEvN" width="400">
 
-### Debt Monitor - Ứng dụng ghi và nhắc nợ cá nhân
+### Debts Monitor - Ứng dụng ghi và nhắc nợ cá nhân
 <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/ea/07/41ea07f1-8203-9eca-7d20-bc069b48464a/AppIconFree-0-0-1x_U007epad-0-1-0-0-85-220.png/434x0w.webp" width="400">
 
 ## Comparison Table
