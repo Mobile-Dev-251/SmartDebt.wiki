@@ -67,7 +67,7 @@ SmartDebt giúp người dùng **giữ tình bạn tốt, không quên nợ, kh�
 |--------|-------------------|
 | **Monthly Active Users (MAU)** | ≥ 100 người dùng hoạt động/tháng |
 | **Tỷ lệ sử dụng tính năng nhắc nợ** | > 70% người dùng bật thông báo |
-| **Số lượng khoản nợ được ghi nhận/tháng** | ≥ 500 giao dịch |
+| **Số lượng khoản nợ được ghi nhận/tháng** | ≥ 300 giao dịch |
 | **Retention rate sau 30 ngày** | > 60% |
 | **User Satisfaction (rating 4★+)** | Đạt trung bình ≥ 4.0 trên cửa hàng ứng dụng |
 
