@@ -49,7 +49,6 @@ SmartDebt hướng đến việc **xóa bỏ sự ngại ngùng khi nhắc nợ*
 | 🔔 Nhắc lịch tự động | Hệ thống gửi thông báo trước hạn trả |
 | 💰 Quản lý nợ nhóm | Gộp nhiều khoản vào cùng nhóm chi tiêu |
 | 📊 Theo dõi & thống kê | Biểu đồ / bảng tổng kết tình hình nợ |
-| 📤 Xuất & chia sẻ dữ liệu | Tạo file CSV/PDF gửi cho bạn bè |
 
 ---
 
@@ -76,16 +75,6 @@ SmartDebt hướng đến việc **xóa bỏ sự ngại ngùng khi nhắc nợ*
 
 ---
 
-## Team Roles
-| Vai trò | Phụ trách |
-|----------|------------|
-| Product Owner | [Tên thành viên] |
-| UI/UX Designer | [Tên thành viên] |
-| Frontend Developer | [Tên thành viên] |
-| Backend Developer | [Tên thành viên] |
-| Tester | [Tên thành viên] |
-
----
 
 
 
