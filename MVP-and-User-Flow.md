@@ -48,30 +48,23 @@
 
 ### Flow 1: Tạo nhắc nợ (Create Reminder)
 
-#### Step-by-step
+<img width="608" height="1200" alt="Flow1" src="https://github.com/user-attachments/assets/9519398e-deeb-4a76-979c-b35b18173f47" />
 
-1. Mở app → nếu chưa login, chọn **“Continue as Guest”** hoặc **Đăng ký**.  
-2. Tại Dashboard, nhấn **Thêm người nợ**.  
-3. Nhập thông tin: *Tên, Số điện thoại, Email (tùy chọn), Ghi chú* → **Lưu**.  
+1. Người dùng muốn nhắc nợ -> mở app.
+2. Tại Dashboard, nhấn **Nhắc nợ**.  
+3. Chọn phương thức nhắc (SMS/ Notification).  
 4. Mở hồ sơ người nợ vừa thêm → chọn **Tạo nhắc nợ**.  
-5. Nhập:
+5. Nhập theo template:
    - Số tiền  
    - Ngày hết hạn  
    - Thời điểm nhắc *(VD: 1 ngày trước, sáng ngày đến hạn)*  
    - Bật lặp lại (optional)
-6. Client gửi request đến server → server tạo record + schedule job vào queue.  
-7. Hiển thị xác nhận, trả về Dashboard → mục **Upcoming** hiển thị item mới.
-
-#### Edge cases
-- Nếu **offline**: lưu local, sync khi có mạng.  
-- Validate: `amount > 0`, `dueDate >= today`.  
-- Nếu là **guest**: chỉ lưu local hoặc nhắc đăng ký để sync.
-
----
+6. Xác nhận gửi → server tạo record + schedule job vào queue.  
+7. Cập nhật trạng thái → Ghi vào log lịch sử nhắc nợ.
 
 ### Flow 2: Nhận & xử lý thông báo (Remind & Mark Paid)
 
-#### Step-by-step
+<img width="886" height="1061" alt="Flow2" src="https://github.com/user-attachments/assets/a4c0e42e-be1e-49b7-bf8e-a13d99ff7677" />
 
 1. Khi đến thời điểm trigger → server/worker gửi **push notification** (hoặc local alarm nếu app đang foreground).  
 2. Notification hiển thị:  
@@ -92,9 +85,3 @@
    - App schedule lại local job hoặc gửi request server tạo nhắc mới.  
 7. Nếu chọn **Liên hệ**:
    - Mở dialer hoặc chat app theo cài đặt.
-
-#### Edge cases
-- Nếu **offline**, push có thể không tới → app nên có **local fallback** (local notification).  
-- Khi **mark paid**, nếu có nhiều reminder lặp → cần rule rõ (hủy tất cả hay chỉ instance hiện tại).
-
----
