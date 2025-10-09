@@ -44,8 +44,6 @@
 
 ## User Flows
 
-[Xem sơ đồ chi tiết tại đây](https://drive.google.com/file/d/1EjVC-ADpIqmndTyAEr1s8hg6HoaoEqbU/view?usp=sharing)
-
 ### Flow 1: Tạo nhắc nợ (Create Reminder)
 
 <img width="608" height="1200" alt="Flow1" src="https://github.com/user-attachments/assets/9519398e-deeb-4a76-979c-b35b18173f47" />
