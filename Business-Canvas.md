@@ -1,7 +1,7 @@
 # Business Canvas – SmartDebt 💸
 
 Ứng dụng giúp sinh viên và bạn bè **ghi nhớ, theo dõi và nhắc lịch các khoản nợ nhỏ lẻ**, như mượn tiền mua trà sữa, chia tiền ăn, đóng tiền in,…  
-SmartDebt giúp người dùng **giữ tình bạn tốt, không quên nợ, không ngại nhắc**, mang đến sự **minh bạch tài chính và tiện lợi** trong đời sống hàng ngày.
+SmartDebt giúp người dùng **luôn giữ mối quan hệ tốt đẹp, không quên nợ, không ngại nhắc**, mang đến sự **minh bạch tài chính và tiện lợi** trong đời sống hàng ngày.
 
 ---
 
@@ -97,10 +97,20 @@ SmartDebt giúp người dùng **giữ tình bạn tốt, không quên nợ, kh�
 
 ---
 
+## 9. Revenue
+
+| Nguồn doanh thu | Mô tả | Giai đoạn áp dụng |
+|------------|-----------|-----------|
+| **Quảng cáo trong ứng dụng (In-app Ads)** | Hiển thị quảng cáo nhỏ, không làm gián đoạn trải nghiệm người dùng. Các quảng cáo được chọn lọc, ưu tiên các sản phẩm tài chính – ngân hàng – ví điện tử phù hợp với sinh viên. | Ngắn hạn (sau khi có lượng người dùng ổn định ) |
+| **Gói Premium không quảng cáo** | Người dùng có thể trả phí nhỏ (khoảng 25.000 – 30.000 VND/tháng) để loại bỏ quảng cáo và mở khóa các tính năng nâng cao như: nhắc nợ qua SMS/Zalo, đồng bộ đa thiết bị, xuất file CSV. | Trung hạn |
+| **Sponsorship / Branding hợp tác trường đại học** | Cung cấp phiên bản “Campus Edition” có logo/trường, hoặc đồng thương hiệu cho các sự kiện tài chính – fintech sinh viên. | Dài hạn |
+
+---
+
 ## 🧠 Summary
 
 SmartDebt không chỉ là một app nhắc nợ – mà là **người bạn đồng hành tài chính cá nhân**.  
-Ứng dụng hướng đến sự **minh bạch, nhẹ nhàng, và đáng tin cậy**, giúp người dùng duy trì **sự cân bằng giữa tiền bạc và tình bạn**.  
+Ứng dụng hướng đến sự **minh bạch, nhẹ nhàng, và đáng tin cậy**, giúp người dùng duy trì **sự cân bằng giữa tiền bạc và các mối quan hệ**.  
 
 ---
 
