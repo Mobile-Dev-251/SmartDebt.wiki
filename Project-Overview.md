@@ -56,11 +56,12 @@ SmartDebt hướng đến việc **xóa bỏ sự ngại ngùng khi nhắc nợ*
 ## Tech Stack (Proposed)
 | Thành phần | Công nghệ |
 |-------------|------------|
-| Frontend | React Native / Flutter |
-| Backend | Node.js + Express |
-| Database | MongoDB / Firebase |
+| Frontend | React Native (cross-platform mobile app). |
+| Backend | Node.js. |
+| Database | PostgreSQL. |
 | Authentication | Google OAuth, Email Login |
 | Cloud | Firebase / AWS |
+| Notification | Firebase Cloud Messaging (FCM). |
 
 ---
 
